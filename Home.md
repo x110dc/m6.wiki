@@ -6,3 +6,4 @@
     - updated >= -7d AND timespent > 0 AND assignee was currentUser()
     - use 'participants'  to get list of issues?
 
+## TODO
